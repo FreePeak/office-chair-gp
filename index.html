@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Office Chair GP</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ui">
+  <div id="stats" class="panel">
+    <div>SPEED <span id="spd">0</span> KM/H</div>
+    <div>DIST <span id="dst">0</span> / 1500 M</div>
+  </div>
+  <div id="place" class="panel">1ST</div>
+  <div id="timerBox" class="panel"><span id="tim">120</span>s</div>
+  <div id="boostWrap" class="panel">
+    <div id="boostLabel">COFFEE BOOST</div>
+    <div id="boostBar"><div id="boostFill"></div></div>
+  </div>
+  <div id="announce"></div>
+  <div id="bubbles"></div>
+</div>
+<div id="steerL" class="tbtn">&#8592;</div>
+<div id="steerR" class="tbtn">&#8594;</div>
+<div id="driftBtn">DRIFT</div>
+<div id="overlay"><div id="card"></div></div>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
+<script src="story.js"></script>
+<script src="shared/meta.js"></script>
+<script src="audio.js"></script>
+<script src="chair.js"></script>
+<script src="corridor.js"></script>
+<script src="obstacles.js"></script>
+<script src="rivals.js"></script>
+<script src="ui.js"></script>
+<script src="main.js"></script>
+<script type="module">
+import * as THREE from 'three';
+window.OCGP_BOOT(THREE);
+</script>
+</body>
+</html>
